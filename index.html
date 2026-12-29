@@ -8,7 +8,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Portfolio of Phani Sri Gandepalli, a Computer Science student interested in AI Engineering and DevOps Engineering.">
+    <meta name="description" content="Portfolio of Phani Sri Gandepalli, aspiring AI Engineer and Junior DevOps Engineer.">
     <meta name="author" content="Phani Sri Gandepalli">
 
     <link rel="shortcut icon" href="favicon.ico">
@@ -16,14 +16,121 @@
     <link href="https://fonts.googleapis.com/css?family=Lato:300,400,300italic,400italic" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet">
 
-    <!-- Font Awesome -->
     <script defer src="assets/fontawesome/js/all.js"></script>
-
-    <!-- Bootstrap -->
     <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
-
-    <!-- Theme CSS -->
     <link id="theme-style" rel="stylesheet" href="assets/css/styles.css">
+
+    <style>
+        /* Project cards */
+        .projects-section .project-card {
+            display: block;
+            padding: 24px;
+            margin-bottom: 24px;
+            border: 1px solid rgba(128, 128, 128, 0.22);
+            border-radius: 12px;
+            background: rgba(128, 128, 128, 0.035);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .projects-section .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.09);
+        }
+
+        .project-card h3 {
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        .project-card p {
+            line-height: 1.75;
+        }
+
+        .project-tech {
+            margin: 16px 0;
+        }
+
+        .project-tech strong {
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        .project-tech span {
+            display: inline-block;
+            font-size: 12px;
+            padding: 6px 11px;
+            margin: 3px 3px 3px 0;
+            border-radius: 20px;
+            background: rgba(128, 128, 128, 0.15);
+        }
+
+        .project-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .project-links .btn {
+            margin: 0;
+        }
+
+        .project-disclaimer {
+            font-size: 12px;
+            margin-top: 14px;
+            opacity: 0.85;
+        }
+
+        /* Skills */
+        .skill-category {
+            margin-top: 20px;
+        }
+
+        .skill-category h3 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .skill-category .skill-item {
+            padding: 9px 0;
+            border-bottom: 1px solid rgba(128, 128, 128, 0.15);
+        }
+
+        /* Profile photo: small, natural proportions, no crop */
+        .header .profile-image {
+            width: 65px !important;
+            height: auto !important;
+            max-width: 65px !important;
+            max-height: 100px;
+            object-fit: contain !important;
+            object-position: center;
+            border-radius: 6px !important;
+            display: block;
+            margin-right: 16px;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 767px) {
+            .header .profile-image {
+                width: 65px !important;
+                height: auto !important;
+                max-width: 65px !important;
+                max-height: 100px;
+                margin-right: 12px;
+                margin-bottom: 12px;
+            }
+
+            .project-card {
+                padding: 17px !important;
+            }
+
+            .project-links .btn {
+                font-size: 12px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -34,15 +141,17 @@
             <div class="row align-items-center">
 
                 <div class="col">
+
                     <img
-                        class="profile-image img-fluid float-start rounded-circle"
-                        src="assets/images/profile.png"
+                        class="profile-image img-fluid float-start"
+                        src="assets/images/profile.png?v=4"
                         alt="Profile photo of Phani Sri Gandepalli"
+                        width="65"
                     />
 
                     <div class="profile-content">
                         <h1 class="name">Phani Sri Gandepalli</h1>
-                        <h2 class="desc">Aspiring AI Engineer | DevOps Engineer</h2>
+                        <h2 class="desc">Aspiring AI Engineer | Junior DevOps Engineer</h2>
 
                         <ul class="social list-inline">
                             <li class="list-inline-item">
@@ -67,23 +176,18 @@
                 <div class="col-12 col-md-auto">
                     <div class="dark-mode-switch d-flex">
                         <div class="form-check form-switch mx-auto mx-md-0">
-                            <input
-                                type="checkbox"
-                                class="form-check-input me-2"
-                                id="darkSwitch"
-                            />
+                            <input type="checkbox"
+                                   class="form-check-input me-2"
+                                   id="darkSwitch" />
                             <label class="custom-control-label" for="darkSwitch">
                                 Dark Mode
                             </label>
                         </div>
                     </div>
 
-                    <a
-                        class="btn btn-cta-primary"
-                        href="https://www.linkedin.com/in/gandepalli-phani-sri/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
+                    <a class="btn btn-cta-primary"
+                       href="https://www.linkedin.com/in/gandepalli-phani-sri/"
+                       target="_blank" rel="noopener noreferrer">
                         <i class="fas fa-paper-plane"></i> Connect With Me
                     </a>
                 </div>
@@ -110,15 +214,14 @@
                                 I am a Computer Science and Engineering student
                                 specializing in Artificial Intelligence and Data
                                 Science, with a strong interest in AI Engineering
-                                and DevOps. I am passionate about exploring emerging
-                                technologies and understanding how intelligent
-                                systems are designed, developed, and deployed.
-                                I enjoy learning through practical projects,
-                                strengthening my problem-solving abilities, and
-                                continuously expanding my technical knowledge.
-                                My goal is to build efficient, reliable, and
-                                scalable technology solutions while growing
-                                as an engineer.
+                                and DevOps. I enjoy exploring emerging technologies
+                                and building practical applications using programming,
+                                artificial intelligence, and modern development tools.
+                                I am also developing my understanding of DevOps
+                                practices such as version control, containerization,
+                                automation, and software deployment. My goal is to
+                                grow as an engineer and contribute to building
+                                efficient, reliable, and scalable technology solutions.
                             </p>
                         </div>
                     </div>
@@ -126,47 +229,106 @@
 
 
                 <!-- PROJECTS -->
-                <section class="latest section">
+                <section class="latest section projects-section">
                     <div class="section-inner shadow-sm rounded">
-                        <h2 class="heading">Projects & Practical Work</h2>
+                        <h2 class="heading">
+                            <i class="fas fa-laptop-code"></i> Featured Projects
+                        </h2>
 
                         <div class="content">
-                            <p>
-                                I am interested in developing practical
-                                technology solutions in Artificial Intelligence,
-                                software development, and related areas.
-                                Visit my GitHub profile to explore my repositories
-                                and ongoing work.
-                            </p>
 
-                            <div class="item featured text-center">
-                                <h3 class="title mb-3">
-                                    <a
-                                        href="https://github.com/phanisri2230"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
-                                        Explore My GitHub Projects
-                                    </a>
+                            <!-- PROJECT 1 -->
+                            <article class="project-card">
+                                <h3 class="title">
+                                    <i class="fas fa-brain"></i>
+                                    NeuroVision AI
                                 </h3>
 
-                                <p class="desc text-start">
-                                    My GitHub profile contains my coding work,
-                                    technical experiments, and project development
-                                    activities. I continue to build and improve
-                                    my practical skills through hands-on work.
+                                <p>
+                                    An explainable AI-powered brain MRI analysis
+                                    and classification research prototype.
+                                    It uses ResNet18 transfer learning to classify
+                                    MRI images into four categories: glioma,
+                                    meningioma, no tumor, and pituitary.
+                                    Grad-CAM visualizations help users explore
+                                    image regions influencing model predictions.
                                 </p>
 
-                                <a
-                                    class="btn btn-cta-secondary"
-                                    href="https://github.com/phanisri2230"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                >
-                                    <i class="fab fa-github"></i>
-                                    Visit GitHub Profile
-                                </a>
-                            </div>
+                                <div class="project-tech">
+                                    <strong>Technologies Used</strong><br>
+                                    <span>Python</span>
+                                    <span>PyTorch</span>
+                                    <span>ResNet18</span>
+                                    <span>FastAPI</span>
+                                    <span>React</span>
+                                    <span>Vite</span>
+                                    <span>JavaScript</span>
+                                    <span>Grad-CAM</span>
+                                </div>
+
+                                <div class="project-links">
+                                    <a class="btn btn-cta-secondary"
+                                       href="https://github.com/phanisri2230/NeuroVision-AI"
+                                       target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-github"></i>
+                                        View Source Code
+                                    </a>
+
+                                    <a class="btn btn-cta-primary"
+                                       href="https://youtu.be/hlak48Sb3m0"
+                                       target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-youtube"></i>
+                                        Watch Demo
+                                    </a>
+                                </div>
+
+                                <p class="project-disclaimer">
+                                    Research prototype only. It is not clinically
+                                    validated and is not intended for medical diagnosis.
+                                </p>
+                            </article>
+
+
+                            <!-- PROJECT 2 -->
+                            <article class="project-card">
+                                <h3 class="title">
+                                    <i class="fas fa-file-alt"></i>
+                                    Research Simplifier Using LLM
+                                </h3>
+
+                                <p>
+                                    An AI-powered web application that helps
+                                    students, researchers, and professionals
+                                    understand complex research papers.
+                                    Users can upload PDF research papers and
+                                    receive simplified explanations, concise
+                                    summaries, important key points, and
+                                    extracted keywords using OpenAI Large
+                                    Language Models.
+                                </p>
+
+                                <div class="project-tech">
+                                    <strong>Technologies Used</strong><br>
+                                    <span>Python</span>
+                                    <span>Flask</span>
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                    <span>JavaScript</span>
+                                    <span>OpenAI API</span>
+                                    <span>PyPDF2</span>
+                                    <span>python-dotenv</span>
+                                </div>
+
+                                <div class="project-links">
+                                    <a class="btn btn-cta-secondary"
+                                       href="https://github.com/phanisri2230/Research-Simplifier-LLM-"
+                                       target="_blank" rel="noopener noreferrer">
+                                        <i class="fab fa-github"></i>
+                                        View Source Code
+                                    </a>
+                                </div>
+                            </article>
+
                         </div>
                     </div>
                 </section>
@@ -178,27 +340,23 @@
                         <h2 class="heading">Career Interests</h2>
 
                         <div class="content">
-
                             <div class="item">
                                 <h3 class="title">Artificial Intelligence Engineering</h3>
                                 <p>
                                     Interested in building intelligent applications,
-                                    understanding machine learning concepts, and
-                                    exploring how AI can be applied to practical
-                                    problems.
+                                    exploring machine learning concepts, and
+                                    applying AI technologies to practical problems.
                                 </p>
                             </div>
 
                             <div class="item">
-                                <h3 class="title">DevOps Engineering</h3>
+                                <h3 class="title">Junior DevOps Engineering</h3>
                                 <p>
-                                    Interested in learning software deployment,
-                                    automation, containerization, and practices
-                                    that help make applications reliable and
-                                    maintainable.
+                                    Interested in version control, Linux environments,
+                                    containerization, CI/CD workflows, cloud platforms,
+                                    automation, and reliable software deployment.
                                 </p>
                             </div>
-
                         </div>
                     </div>
                 </section>
@@ -211,16 +369,13 @@
 
                         <div class="content">
                             <p>
-                                Explore my repositories and follow my journey
-                                as I continue developing my technical skills.
+                                Explore my repositories and follow my work
+                                through practical projects.
                             </p>
 
-                            <a
-                                class="btn btn-cta-secondary"
-                                href="https://github.com/phanisri2230"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
+                            <a class="btn btn-cta-secondary"
+                               href="https://github.com/phanisri2230"
+                               target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github"></i>
                                 github.com/phanisri2230
                             </a>
@@ -234,14 +389,13 @@
             <!-- RIGHT COLUMN -->
             <div class="secondary col-lg-4 col-12">
 
-                <!-- BASIC INFORMATION -->
+                <!-- CONTACT -->
                 <aside class="info aside section">
                     <div class="section-inner shadow-sm rounded">
                         <h2 class="heading">Contact & Profiles</h2>
 
                         <div class="content">
                             <ul class="list-unstyled">
-
                                 <li>
                                     <i class="fas fa-map-marker-alt"></i>
                                     <span>India</span>
@@ -249,112 +403,82 @@
 
                                 <li>
                                     <i class="fab fa-linkedin"></i>
-                                    <a
-                                        href="https://www.linkedin.com/in/gandepalli-phani-sri/"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
+                                    <a href="https://www.linkedin.com/in/gandepalli-phani-sri/"
+                                       target="_blank" rel="noopener noreferrer">
                                         LinkedIn Profile
                                     </a>
                                 </li>
 
                                 <li>
                                     <i class="fab fa-github"></i>
-                                    <a
-                                        href="https://github.com/phanisri2230"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
+                                    <a href="https://github.com/phanisri2230"
+                                       target="_blank" rel="noopener noreferrer">
                                         GitHub Profile
                                     </a>
                                 </li>
-
                             </ul>
                         </div>
                     </div>
                 </aside>
 
 
-                <!-- SKILLS -->
+                <!-- TECHNICAL SKILLS -->
                 <aside class="skills aside section">
                     <div class="section-inner shadow-sm rounded">
                         <h2 class="heading">Technical Skills</h2>
 
                         <div class="content">
-
                             <p class="intro">
-                                My technical interests include programming,
-                                web development, Artificial Intelligence,
-                                Machine Learning fundamentals, and database
-                                management. I continue to strengthen my skills
-                                through practical learning and projects.
+                                My technical skills and foundational knowledge
+                                cover programming, web development, AI, and
+                                DevOps-related technologies.
                             </p>
 
                             <div class="skillset">
 
-                                <div class="item">
-                                    <h3 class="level-title">
-                                        Python
-                                        <span class="level-label">Programming</span>
-                                    </h3>
+                                <div class="skill-category">
+                                    <h3>Programming & Scripting</h3>
+                                    <div class="skill-item">Python</div>
+                                    <div class="skill-item">C++</div>
+                                    <div class="skill-item">JavaScript</div>
                                 </div>
 
-                                <div class="item">
-                                    <h3 class="level-title">
-                                        C++
-                                        <span class="level-label">Programming</span>
-                                    </h3>
+                                <div class="skill-category">
+                                    <h3>DevOps & Cloud — Foundational</h3>
+                                    <div class="skill-item">DevOps Fundamentals</div>
+                                    <div class="skill-item">Linux Fundamentals</div>
+                                    <div class="skill-item">Git & GitHub</div>
+                                    <div class="skill-item">Docker & Containerization</div>
+                                    <div class="skill-item">CI/CD Concepts</div>
+                                    <div class="skill-item">Jenkins Fundamentals</div>
+                                    <div class="skill-item">GitHub Actions</div>
+                                    <div class="skill-item">Kubernetes Fundamentals</div>
+                                    <div class="skill-item">AWS Cloud Fundamentals</div>
+                                    <div class="skill-item">Terraform Fundamentals</div>
+                                    <div class="skill-item">Ansible Fundamentals</div>
                                 </div>
 
-                                <div class="item">
-                                    <h3 class="level-title">
-                                        JavaScript
-                                        <span class="level-label">Web Development</span>
-                                    </h3>
+                                <div class="skill-category">
+                                    <h3>Web Development</h3>
+                                    <div class="skill-item">HTML & CSS</div>
+                                    <div class="skill-item">React & Next.js Basics</div>
                                 </div>
 
-                                <div class="item">
-                                    <h3 class="level-title">
-                                        HTML &amp; CSS
-                                        <span class="level-label">Web Development</span>
-                                    </h3>
+                                <div class="skill-category">
+                                    <h3>AI & Data Science</h3>
+                                    <div class="skill-item">Machine Learning Fundamentals</div>
                                 </div>
 
-                                <div class="item">
-                                    <h3 class="level-title">
-                                        React &amp; Next.js
-                                        <span class="level-label">Basics</span>
-                                    </h3>
+                                <div class="skill-category">
+                                    <h3>Database & Productivity</h3>
+                                    <div class="skill-item">SQL</div>
+                                    <div class="skill-item">Microsoft Excel — Intermediate</div>
                                 </div>
 
-                                <div class="item">
-                                    <h3 class="level-title">
-                                        SQL
-                                        <span class="level-label">Database</span>
-                                    </h3>
-                                </div>
-
-                                <div class="item">
-                                    <h3 class="level-title">
-                                        Machine Learning
-                                        <span class="level-label">Fundamentals</span>
-                                    </h3>
-                                </div>
-
-                                <div class="item">
-                                    <h3 class="level-title">
-                                        Microsoft Excel
-                                        <span class="level-label">Intermediate</span>
-                                    </h3>
-                                </div>
-
-                                <p>
-                                    <a
-                                        class="more-link"
-                                        href="https://github.com/phanisri2230"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                    >
+                                <p class="mt-3">
+                                    <a class="more-link"
+                                       href="https://github.com/phanisri2230"
+                                       target="_blank" rel="noopener noreferrer">
                                         <i class="fas fa-external-link-alt"></i>
                                         More on GitHub
                                     </a>
@@ -372,7 +496,6 @@
                         <h2 class="heading">Education</h2>
 
                         <div class="content">
-
                             <div class="item">
                                 <h3 class="title">
                                     <i class="fas fa-graduation-cap"></i>
@@ -390,7 +513,6 @@
 
                                 <span class="year">Expected Graduation: 2027</span>
                             </div>
-
                         </div>
                     </div>
                 </aside>
@@ -403,19 +525,12 @@
 
                         <div class="content">
                             <ul class="list-unstyled">
-
                                 <li class="item">
-                                    <span class="title">
-                                        <strong>English</strong>
-                                    </span>
+                                    <span class="title"><strong>English</strong></span>
                                 </li>
-
                                 <li class="item">
-                                    <span class="title">
-                                        <strong>Telugu</strong>
-                                    </span>
+                                    <span class="title"><strong>Telugu</strong></span>
                                 </li>
-
                             </ul>
                         </div>
                     </div>
@@ -429,10 +544,10 @@
 
                         <div class="content">
                             <p>
-                                Aspiring to grow as an AI and DevOps Engineer
-                                by continuously learning, building practical
-                                solutions, and contributing to technology-driven
-                                teams.
+                                Aspiring to grow as an AI Engineer and Junior
+                                DevOps Engineer by building practical solutions,
+                                strengthening technical foundations, and
+                                contributing to technology-driven teams.
                             </p>
                         </div>
                     </div>
@@ -448,11 +563,8 @@
                             <p>
                                 This portfolio uses the free Developer Theme
                                 created by
-                                <a
-                                    href="https://themes.3rdwavemedia.com/"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                >
+                                <a href="https://themes.3rdwavemedia.com/"
+                                   target="_blank" rel="noopener noreferrer">
                                     Xiaoying Riley at 3rd Wave Media
                                 </a>.
                             </p>
@@ -478,11 +590,8 @@
                 <span class="sr-only">love</span>
                 <i class="fas fa-heart"></i>
                 by
-                <a
-                    href="https://themes.3rdwavemedia.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
+                <a href="https://themes.3rdwavemedia.com"
+                   target="_blank" rel="noopener noreferrer">
                     Xiaoying Riley
                 </a>
                 for developers
